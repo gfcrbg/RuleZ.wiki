@@ -1,7 +1,3 @@
-# RuleZ
-
-
-
 ### Docs and Reference
 
 [Documentation](https://sassierulez.wordpress.com/)
