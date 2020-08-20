@@ -32,6 +32,31 @@ The benefit of testing in Sassie Main is not having to wait for Sassie to sync U
 
 ### Comments
 RuleZ comments, `// <-- Double forward slash to comment`, are necessary to explain each block of RuleZ code.  Keep it simple and succinct.  Word the comment for easy explanation.  The purpose is to simply copy and paste the comment to personnel that require an understanding of what the code is doing.
+
+***
+
+### Writing Format
+```
+// Last Updated: {enter date}
+
+
+
+
+//*******************************
+// {NAME OF SECTION} - Begin
+//*******************************
+
+// {comments go here -->} If QID 1631 is answered Option 2, then disappear and clear answer to QID 1641.
+ifQ(1631)
+.answered(2)
+.disappear(Q(1641))
+.clearAnswer(Q(1641))
+
+//*******************************
+// {NAME OF SECTION} - End
+//*******************************
+```
+
 ***
 
 ### Workflow
@@ -39,6 +64,7 @@ RuleZ comments, `// <-- Double forward slash to comment`, are necessary to expla
 2. Select appropriate environment to test RuleZ.
 3. If tests are successful, request the user to review your work for approval.
 4. If approved, commit code to the live environment.  Copy finalized code and paste in GitHub.  Create new folder if necessary. 
+
 ***
 
 ### Training
