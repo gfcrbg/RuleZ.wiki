@@ -17,13 +17,15 @@ Add advice, tips, suggestions, or posts.
 The RuleZ [repo](https://github.com/gfcrbg/RuleZ) contains the scripts on every scorecard.  
 Copy the finalized code from Sassie and paste in the RuleZ repo.  Commit to respected file.
 
+GitHub Dark [installation](https://github.com/StylishThemes/GitHub-Dark).
+
 ***
 
 ### Test Environments
-Sassie UAT  
+Sassie [UAT](https://uat.realitybasedreports.com/index.norm.php)  
 UAT is the preferred test environment.  Absolutely nothing will affect the data in Sassie Main.  For an updated environment, submit a support tracker and request a UAT sync.  This can take anywhere from 30 to 120 minutes.
 
-Sassie Main  
+Sassie [Main](https://www.sassieshop.com/2mysteryshopinc/admin/LoginAdmin.norm.php?mode=submit&relogin=)  
 The benefit of Sassie Main is not having to wait for Sassie to sync UAT.  Copy a scorecard to the client ‘Test Environ’ and perform tests there.
 
 ***
