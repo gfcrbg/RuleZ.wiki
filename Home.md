@@ -1,1 +1,45 @@
-Welcome to the RuleZ wiki!
+# RuleZ
+
+
+
+### Docs and Reference
+
+[Documentation](https://sassierulez.wordpress.com/)
+
+[Cause and Effect](https://www.sassieshop.com/site/z/rulez/index.php)
+
+***
+
+### GitHub
+This wiki is the hub for all things RuleZ.  
+Add advice, tips, suggestions, or posts.
+
+The RuleZ [repo](https://github.com/gfcrbg/RuleZ) contains the scripts on every scorecard.  
+Copy the finalized code from Sassie and paste in the RuleZ repo.  Commit to respected file.
+
+***
+
+### Test Environments
+Sassie UAT  
+UAT is the preferred test environment.  Absolutely nothing will affect the data in Sassie Main.  For an updated environment, submit a support tracker and request a UAT sync.  This can take anywhere from 30 to 120 minutes.
+
+Sassie Main  
+The benefit of Sassie Main is not having to wait for Sassie to sync UAT.  Copy a scorecard to the client ‘Test Environ’ and perform tests there.
+
+***
+
+### Comments
+RuleZ comments, `// <-- Double forward slash to comment`, are necessary to explain each block of RuleZ code.  Keep it simple and succinct.  Word the comment for easy explanation.  The purpose is to simply copy and paste the comment to personnel that require an understanding of what the code is doing.
+***
+
+### Workflow
+1. User requests RuleZ via IT ticket submission in Salesforce.  Verify, with the user, the correct scorecard by survey ID.  Not survey title.
+2. Select appropriate environment to test RuleZ.
+3. If tests are successful, request the user to review your work for approval.
+4. If approved, commit code to the live environment.  Copy finalized code and paste in GitHub.  Create new folder if necessary. 
+***
+
+### Training
+_work in progress_   
+Sandbox --> Exercises --> Minor RuleZ requests --> Major RuleZ requests
+
