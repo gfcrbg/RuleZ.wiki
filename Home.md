@@ -10,6 +10,14 @@
 
 ***
 
+### Workflow
+1. User requests RuleZ via IT ticket submission in Salesforce.  Verify, with the user, the correct scorecard by survey ID.  Not survey title.
+2. Select appropriate environment to test RuleZ.
+3. If tests are successful, request the user to review your work for approval.
+4. If approved, commit code to the live environment.  Copy finalized code and paste in GitHub.  Create new folder if necessary. 
+
+***
+
 ### GitHub
 This wiki is the hub for all things RuleZ.  
 Add advice, tips, suggestions, or posts.
@@ -56,14 +64,6 @@ ifQ(1631)
 // {NAME OF SECTION} - End
 //*******************************
 ```
-
-***
-
-### Workflow
-1. User requests RuleZ via IT ticket submission in Salesforce.  Verify, with the user, the correct scorecard by survey ID.  Not survey title.
-2. Select appropriate environment to test RuleZ.
-3. If tests are successful, request the user to review your work for approval.
-4. If approved, commit code to the live environment.  Copy finalized code and paste in GitHub.  Create new folder if necessary. 
 
 ***
 
