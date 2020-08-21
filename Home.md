@@ -1,1 +1,69 @@
-Hey look.  A wiki.
+### Docs and Reference
+
+[Documentation](https://sassierulez.wordpress.com/)
+
+[Cause and Effect](https://www.sassieshop.com/site/z/rulez/index.php)
+
+***
+
+### Workflow
+1. User requests RuleZ via IT ticket submission in Salesforce.  Verify, with the user, the correct scorecard by survey ID.  Not survey title.
+2. Select appropriate environment to test RuleZ.
+3. If tests are successful, request the user to review your work for approval.
+4. If approved, commit code to the live environment.  Copy finalized code and paste in GitHub.  Create new folder if necessary. 
+
+***
+
+### GitHub
+This wiki is the hub for all things RuleZ.  
+Add advice, tips, suggestions, or posts.
+
+The RuleZ [repo](https://github.com/gfcrbg/RuleZ) contains the scripts on every scorecard.  
+Copy the finalized code from Sassie and paste in the RuleZ repo.  Commit to respected file.
+
+GitHub Dark [installation](https://github.com/StylishThemes/GitHub-Dark).
+
+***
+
+### Test Environments
+Sassie [UAT](https://uat.realitybasedreports.com/index.norm.php)  
+UAT is the preferred test environment.  Any tests conducted here will absolutely not affect the data in Sassie Main.  For an updated UAT environment, submit a support tracker and request a UAT sync.  A sync can take anywhere from 30 to 120 minutes.
+
+Sassie [Main](https://www.sassieshop.com/2mysteryshopinc/admin/LoginAdmin.norm.php?mode=submit&relogin=)  
+The benefit of testing in Sassie Main is not having to wait for Sassie to sync UAT.  Copy a scorecard to the client ‘Test Environ (RuleZ)’ and conduct tests there.
+
+***
+
+### Comments
+RuleZ comments, `// <-- Double forward slash to comment`, are necessary to explain each block of RuleZ code.  Keep it simple and succinct.  Word the comment for easy explanation.  The purpose is to simply copy and paste the comment to personnel that require an understanding of what the code is doing.
+
+***
+
+### Writing Format
+```
+// Last Updated: {enter date}
+
+
+
+
+//*******************************
+// {NAME OF SECTION} - Begin
+//*******************************
+
+// {comments go here -->} If QID 1631 is answered Option 2, then disappear and clear answer to QID 1641.
+ifQ(1631)
+.answered(2)
+.disappear(Q(1641))
+.clearAnswer(Q(1641))
+
+//*******************************
+// {NAME OF SECTION} - End
+//*******************************
+```
+
+***
+
+### Training
+_work in progress_   
+Sandbox --> Exercises --> Minor RuleZ requests --> Major RuleZ requests
+
