@@ -64,6 +64,9 @@ ifQ(1631)
 ***
 
 ### Training
-_work in progress_   
-Sandbox --> Exercises --> Minor RuleZ requests --> Major RuleZ requests
+  
+1. Sandbox - Utilize _Test Environment: RuleZ Training (Sandbox)_ SID: 4409
+2. Exercises - Utilize _Test Environment: RuleZ Training (Exercises)_ SID: 4417
+3. Minor RuleZ requests - Trainer's discretion. 
+4. Major RuleZ requests - Trainer's discretion. 
 
