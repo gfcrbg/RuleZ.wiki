@@ -2,7 +2,7 @@
 
 [Sassie Knowledge Base](https://help.sassieshop.com/support/home)
 
-[Documentation](https://sassierulez.wordpress.com/)
+[RuleZ Documentation](https://sassierulez.wordpress.com/)
 
 [Cause and Effect](https://www.sassieshop.com/site/z/rulez/index.php)
 
