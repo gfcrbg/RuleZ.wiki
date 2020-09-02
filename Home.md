@@ -4,7 +4,7 @@
 
 [RuleZ Documentation](https://sassierulez.wordpress.com/)
 
-[Cause and Effect](https://www.sassieshop.com/site/z/rulez/index.php)
+[RuleZ Cause and Effect](https://www.sassieshop.com/site/z/rulez/index.php)
 
 ***
 
