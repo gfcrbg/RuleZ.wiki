@@ -76,4 +76,3 @@ ifQ(1631)
 3. **Minor RuleZ requests** - Trainer's discretion. 
 4. **Major RuleZ requests** - Trainer's discretion. 
 
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTbZYCTHMjDve2HqUnRLWVL_ld6KnUpPNntY2Evmw_JsKyEYlu8QhK2XJFGRJQH2hlWHw42KvWLVk4J/pubhtml?widget=true&amp;headers=false"></iframe>
