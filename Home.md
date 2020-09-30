@@ -43,7 +43,11 @@ RuleZ comments, `// <-- Double forward slash to comment`, are necessary to expla
 
 ### Writing Format
 ```
-// Last Updated: {enter date}
+//*******************************	
+// CID: {client ID #}	
+// SID: {survey ID #}	
+// Last Updated: {date}	
+//*******************************	
 
 
 
