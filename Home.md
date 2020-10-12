@@ -1,12 +1,12 @@
 ### Contents
 [Reference](https://github.com/gfcrbg/RuleZ/wiki#reference)  
-[Workflow]()
-[GitHub]()
-[Test Environments]()
-[Comments]()
-[Writing Format]()
-[Training]()  
-
+[Workflow](https://github.com/gfcrbg/RuleZ/wiki#workflow)  
+[GitHub]()  
+[Test Environments]()  
+[Comments]()  
+[Writing Format]()  
+[Training]()    
+ 
 ***
 
 ### Reference
