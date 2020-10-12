@@ -1,7 +1,7 @@
 ### Contents
 [Reference]()
 
-### Docs and Reference
+### Reference
 
 [Sassie Knowledge Base](https://help.sassieshop.com/support/home)
 
