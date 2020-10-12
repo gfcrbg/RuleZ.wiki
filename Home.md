@@ -45,7 +45,7 @@ Sassie [UAT](https://uat.realitybasedreports.com/index.norm.php)
 UAT is the preferred test environment.  Any tests conducted here will absolutely not affect the data in Sassie Main.  For an updated UAT environment, submit a support tracker and request a UAT sync.  A sync can take anywhere from 30 to 120 minutes.
 
 Sassie [Main](https://www.sassieshop.com/2mysteryshopinc/admin/LoginAdmin.norm.php?mode=submit&relogin=)  
-The benefit of testing in Sassie Main is not having to wait for Sassie to sync UAT.  Copy a scorecard to the client ‘Test Environ (RuleZ)’ and conduct tests there.
+The benefit of testing in Sassie Main is not having to wait for Sassie to sync UAT.  Copy a scorecard to the client ‘Test Environment’ and conduct tests there.
 
 ***
 
