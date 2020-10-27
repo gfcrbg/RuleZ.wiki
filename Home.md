@@ -50,7 +50,7 @@ The benefit of testing in Sassie Main is not having to wait for Sassie to sync U
 ***
 
 ### Comments
-RuleZ comments, `// <-- Double forward slash to comment`, are necessary to explain each block of RuleZ code.  Keep it simple and succinct.  Word the comment for easy explanation.  The purpose is to simply copy and paste the comment to personnel that require a basic understanding of what the code is doing.
+RuleZ comments, (double forward slash to comment) `// this is a comment`, are necessary to explain each block of RuleZ code.  Keep it simple and succinct.  Word the comment for easy explanation.  The purpose is to simply copy and paste the comment to personnel that require a basic understanding of what the code is doing.
 
 ***
 
