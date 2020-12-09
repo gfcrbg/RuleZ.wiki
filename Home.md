@@ -31,7 +31,6 @@
 
 ### GitHub
 This wiki is the hub for all things RuleZ.  
-Add advice, tips, suggestions, or posts.
 
 The RuleZ [repo](https://github.com/gfcrbg/RuleZ) contains the scripts on every scorecard.  
 Copy the finalized code from Sassie and paste in the RuleZ repo.  Commit to respected file.
