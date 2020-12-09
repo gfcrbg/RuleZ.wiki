@@ -36,8 +36,6 @@ Add advice, tips, suggestions, or posts.
 The RuleZ [repo](https://github.com/gfcrbg/RuleZ) contains the scripts on every scorecard.  
 Copy the finalized code from Sassie and paste in the RuleZ repo.  Commit to respected file.
 
-GitHub Dark [installation](https://github.com/StylishThemes/GitHub-Dark).
-
 ***
 
 ### Test Environments
