@@ -70,7 +70,7 @@ RuleZ comments, (double forward slash to comment) `// this is a comment`, are ne
 ifQ(1631)
 .answered(2)
 .disappear(Q(1641))
-.clearAnswer(Q(1641))
+.clearAnswer(Q(1641));
 
 //-------------------------------
 // Sub-section - Begin
@@ -80,7 +80,7 @@ ifQ(1631)
 ifQ(3322)
 .answered(3)
 .disappear(Q(1321))
-.clearAnswer(Q(1321))
+.clearAnswer(Q(1321));
 
 //-------------------------------
 // Sub-section - End
