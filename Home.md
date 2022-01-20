@@ -90,6 +90,13 @@ ifQ(3322)
 // {NAME OF SECTION} - End
 //*******************************
 ```
+***  
+
+### Clock Time  
+To trigger RuleZ based on a 24-hour clock, you must utilize seconds in the script.  
+For instance 1pm is written as `46800`.
+
+Quick Reference
 
 ***
 
