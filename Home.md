@@ -96,7 +96,24 @@ ifQ(3322)
 To trigger RuleZ based on a 24-hour clock, you must utilize seconds in the script.  
 For instance 1pm is written as `46800`.
 
-Quick Reference
+**Basic Conversion**  
+
+| Seconds  | Length of Time |
+| ------------- | ------------- |
+| 60  | 1 minute  |
+| 1800  | 30 minutes  |
+| 3600  | 1 hour  |  
+  
+  
+
+**Quick Reference**  
+
+| Hour  | Seconds |
+| ------------- | ------------- |
+| 12:00 AM  | 0  |
+| 1:00 AM  | 3600  |
+
+
 
 ***
 
