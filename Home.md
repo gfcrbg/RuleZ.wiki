@@ -15,8 +15,6 @@
 
 [RuleZ Documentation](https://sassierulez.wordpress.com/)
 
-[RuleZ Cause and Effect](https://www.sassieshop.com/site/z/rulez/index.php)
-
 [Scorecard IDs and Names](https://docs.google.com/spreadsheets/d/140ifGhWZU9y4PekAu6ZI0isBODv-wRanT1fvwsYOFMw/edit#gid=0)
 
 ***
