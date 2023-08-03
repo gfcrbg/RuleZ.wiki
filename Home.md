@@ -26,6 +26,7 @@
 2. Select appropriate environment to test RuleZ.
 3. If tests are successful, request the user to review your work for approval.
 4. If approved, commit code to the live environment.  Copy finalized code and paste in GitHub.  Create new folder if necessary. 
+5. Add a black remark to the scorecard that contains the RuleZ Info.  This is created via the [RuleZ Identifier](https://colab.research.google.com/drive/1VzRF-bOe7GxhQi-FzPbzwvfbW37tg5Mi#scrollTo=JKThtHxYGDC1).
 
 ***
 
