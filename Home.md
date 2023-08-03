@@ -17,6 +17,8 @@
 
 [Scorecard IDs and Names (RuleZ)](https://docs.google.com/spreadsheets/d/140ifGhWZU9y4PekAu6ZI0isBODv-wRanT1fvwsYOFMw/edit#gid=0)
 
+[RuleZ Identifier](https://colab.research.google.com/drive/1VzRF-bOe7GxhQi-FzPbzwvfbW37tg5Mi#scrollTo=JKThtHxYGDC1)
+
 ***
 
 ### Workflow
