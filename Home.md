@@ -6,6 +6,7 @@
 - [Comments](https://github.com/gfcrbg/RuleZ/wiki#comments)  
 - [Writing Format](https://github.com/gfcrbg/RuleZ/wiki#writing-format)  
 - [Clock Time](https://github.com/gfcrbg/RuleZ/wiki#clock-time)  
+- [Closed Location Guidelines](https://github.com/gfcrbg/RuleZ/wiki#closed-location-guidelines)  
 - [Training](https://github.com/gfcrbg/RuleZ/wiki#training)    
  
 ***
