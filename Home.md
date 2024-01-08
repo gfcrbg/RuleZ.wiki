@@ -5,6 +5,7 @@
 - [Test Environments](https://github.com/gfcrbg/RuleZ/wiki#test-environments)  
 - [Comments](https://github.com/gfcrbg/RuleZ/wiki#comments)  
 - [Writing Format](https://github.com/gfcrbg/RuleZ/wiki#writing-format)  
+- [Clock Time](https://github.com/gfcrbg/RuleZ/wiki#clock-time)  
 - [Training](https://github.com/gfcrbg/RuleZ/wiki#training)    
  
 ***
