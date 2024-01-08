@@ -143,7 +143,7 @@ For instance 1pm is written as `46800`.
 
 ### Closed Location Guidelines  
   
-**Scorecard ** 
+**Scorecard** 
 
 Intended Overall Score: 0/0  
 
@@ -154,6 +154,7 @@ Example:  Was the location open during business hours?  Yes-No
 Do not use on conditional or not required QIDs.  
   
   
+
 **RuleZ**  
   
 **A)**  RuleZ code for closed location controls.  Can go by Section(s), QOrder, or QIDs; depends on desired precision.  
