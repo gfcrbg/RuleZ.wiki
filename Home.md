@@ -138,6 +138,10 @@ For instance 1pm is written as `46800`.
 | 11:00 PM  | 82800  |
 
 
+***
+
+### Closed Location Guidelines  
+  
 
 
 
