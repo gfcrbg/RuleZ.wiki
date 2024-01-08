@@ -143,8 +143,57 @@ For instance 1pm is written as `46800`.
 
 ### Closed Location Guidelines  
   
+**Scorecard ** 
 
+Intended Overall Score: 0/0  
 
+**A)**  ESTABLISH MASTER QID  
+Example:  Was the location open during business hours?  Yes-No
+
+**B)**  ESTABLISH -or- CONVERT 'Always Required' QIDs to 'Required when MASTER QID answered 'Yes''  
+Do not use on conditional or not required QIDs.  
+  
+  
+**RuleZ**  
+  
+**A)**  RuleZ code for closed location controls.  Can go by Section(s), QOrder, or QIDs; depends on desired precision.  
+  
+```
+//------------------------------------------------
+// Closed Location Control - Begin
+//------------------------------------------------
+
+BY SECTION
+// If location is closed, nullify QIDs in all scored sections.
+ifQ(MASTER)
+.answered(2)
+.disappear(Section(X), Section(Y), Section(Z))
+.makeNotRequired(Section(X), Section(Y), Section(Z))
+.clearAnswer(Section(X), Section(Y), Section(Z));
+
+BY QORDER
+// If location is closed, nullify QIDs in all scored sections.
+ifQ(MASTER)
+.answered(2)
+.disappear(QOrder(Int X, Int Y))
+.makeNotRequired(QOrder(Int X, Int Y))
+.clearAnswer(QOrder(Int X, Int Y));
+
+//------------------------------------------------
+// Closed Location Control - End
+//------------------------------------------------
+```  
+  
+**B)**  Make time radio buttons for time duration questions dependent on the location-closed master QID. If closed, then disappear, make not required, and clear answer to the time duration QID.  
+  
+```
+// If QID MASTER is answered Option 2, then disappear, make not required, and clear answer to QID X.
+ifQ(MASTER)
+.answered(2)
+.disappear(Q(X))
+.makeNotRequired(Q(X))
+.clearAnswer(Q(X));
+```
 
 ***
 
