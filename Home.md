@@ -147,7 +147,7 @@ For instance 1pm is written as `46800`.
 
 Intended Overall Score: 0/0  
 
-**A)**  ESTABLISH MASTER QID  
+**A)**  ESTABLISH PRIMARY QID  
 Example:  Was the location open during business hours?  Yes-No
 
 **B)**  ESTABLISH -or- CONVERT 'Always Required' QIDs to 'Required when PRIMARY QID answered 'Yes''  
