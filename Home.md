@@ -151,7 +151,7 @@ Intended Overall Score: 0/0
 Example:  Was the location open during business hours?  Yes-No
 
 **B)**  ESTABLISH -or- CONVERT 'Always Required' QIDs to 'Required when PRIMARY QID answered 'Yes''  
-Do not use on conditional or not required QIDs.  
+Do not use on existing conditional or not required QIDs.  
   
   
 
